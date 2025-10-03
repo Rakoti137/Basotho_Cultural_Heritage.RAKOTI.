@@ -1,0 +1,195 @@
+
+
+/*Body Styles*/
+body{
+	margin: 0;
+	padding: 0;
+	font-family: Arial,sans-serif;
+	background-color:yellow;
+	color: green;
+	line-height: 1.6;
+}
+/*Header*/
+header{
+	background:green;
+	color: black;
+	padding: 15px;
+	text-align:left;
+}
+header h1{
+	margin-botton: 10px;
+	font-size: 2rem;
+}
+header p{
+	font-size: 1.1rem;
+	margin-bottom: 15px;
+}
+
+/*Navigation*/
+nav ul{
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	gap: 30px;
+	color: aqua;
+	flex-wrap: wrap;
+}
+
+nav ul li a {
+	color: green;
+	text-decoration: none;
+	font-weight: bold;
+	transition: color 0.3s;
+}
+
+nav ul li a:hover {
+	color: green;
+}
+
+/*Hero Section*/
+.hero {
+	width: 50%;
+	max height:100px;
+	overflow:hidden;
+}
+.hero img {
+	width: 50%;
+	display: block;
+	border-bottom: 5px solid blue;
+}
+
+/*Grid Layout (Clothing & crafts)*/
+.grid {
+	display: grid;
+	grid-template-colums:
+repeat(auto-fit, minmax(250px, 1fr));
+	gap: 40px;
+	padding: 20px;
+}
+
+.grid div {
+	background:green;
+	padding: 15px;
+	border-radius: 8px;
+	box-shadow:0 4px 6px burlywood);
+	transition:transform 0.3s,box-shadow 0.3s;
+}
+.grid div:hover {
+	transform: scale(1.03);
+	box-shadow: 0 6px 12px red);
+}
+.grid img {
+	width: 100px;;
+	height: 100px;
+	border-radius: 10px;
+	margin-bottom: 15px;
+	transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+
+.grid img:hover {
+	transform: scale(1.03);
+	box-shadow: 0 4px 8px yellow);
+}
+
+/*Music & Dance Section */
+section video{
+	background-color: chartreuse;
+	display: ruby-base;
+	margin:20px auto;
+	max-width:50%;
+	border:3px solid lime;
+	border-radius: 8px;
+}
+
+/*Articles*/
+article {
+background:black;
+margin: 15px;
+padding: 15px;
+border-left: 5px solid lime;
+border-radius: 5px;
+}
+
+/*Contact Form*/
+form {
+color: blue;
+max-width:600px;
+margin: 20px auto;
+background:yellow;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 4px 6px blueviolet;
+}
+form label {
+display:block:
+margin:10px 0 5px;
+font-weight: bold;
+}
+
+form input,
+form select'
+form textarea {
+width:200px;
+padding: 10px;
+margin-bottom: 15px;
+border: 1 px solid #ccc;
+border-radius:5px;
+transition: border-color 0.3s, box-shadow 0.3s;
+} 
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+	border-color: green;
+	box-shadow: 0 0 5px plum;
+	outline: none;
+}
+
+form button {
+background: blue;
+color:  blue;
+border: none;
+padding: 12px 20px;
+cursor:pointer;
+font-size: 1 rem;
+border-radius:5px;
+transition:background 0.3s;
+}
+form button:hover {
+background: black;
+color: blue;
+}
+
+/*Responsive*/
+@media (max-width: 768px) {
+header h1 {
+	font-size: 1.5rem;
+}
+ nav ul { 
+	flex-direction: column;
+}
+ nav ul li {
+	margin: 10px 0;
+  }
+} 
+ 
+/*crafts*/
+
+body{
+	margin: 0;
+	padding: 0;
+	font-family: Arial,sans-serif;
+	background-color:brown;
+	color: green;
+	line-height: 1.6;
+}
+/*Header*/
+header{
+	gap: 20px;
+	background:blueviolet;
+	color: black;
+	padding: 15px;
+	text-align:left;
+}
+
+
